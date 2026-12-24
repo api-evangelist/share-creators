@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Share Creators is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Share Creators is a software company based in Burlingame, in the San Francisco Bay Area, that builds an AI-powered digital asset management (DAM) platform, marketed with the Blueberry product (product.blueberry-ai.com). It manages visual and 3D assets of all file types (including 3ds Max and Maya files) with AI recognition and search, workflow integrations and team collaboration for gaming, advertising design, e-commerce, industrial and architectural design teams, and also offers game art consulting services.
 
-**Areas:** Company
+**Areas:** Company · Digital Asset Management · Artificial Intelligence · Gaming · Design · Collaboration · 3D
 
 ## Share Creators on APIs.io
 
 Everything profiled for Share Creators is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/share-creators/](https://apis.io/providers/share-creators/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Share Creators Open API](https://apis.io/apis/share-creators/share-creators-open-api/) — The Share Creators integrations page says customers can "use our open API to connect all of your tools" and directs them to contact the company; no public…
 
 ### Published properties
 
@@ -82,38 +86,56 @@ Authentication, trust centre, and vulnerability disclosure.
 
 - [Share Creators Domain Security](https://apis.io/security/share-creators/share-creators-domain-security/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Share Creators Plans Pricing](https://apis.io/plans/share-creators/share-creators-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Share Creators Rate Limits](https://apis.io/rate-limits/share-creators/share-creators-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.nasdaqprivatemarket.com/)
+- [Website](https://sharecreators.com)
+- [Pricing](https://www.sharecreators.com/pricing)
+- [Sign up](https://product.blueberry-ai.com/start?redirect=%2Forange)
+- [Support](https://www.sharecreators.com/contact)
+- [Blog](https://www.sharecreators.com/blog)
+- [Terms of service](https://product.blueberry-ai.com/static/html/terms.html)
+- [Privacy policy](https://product.blueberry-ai.com/static/html/policy.html)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-21
+**Kin Score 18.0** — emerging · rubric 0.30.0 · scored 2026-12-24
 
 | Facet | Score |
 |---|---|
-| Discoverability | 26.8 |
+| Discoverability | 57.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
-| Access clarity | 0.0 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 50.6 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 2.5** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
-| Rate Limit Signal | — |
+| Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
@@ -132,7 +154,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/share-creators/](https://apis.io/providers/share-creators/).
 
